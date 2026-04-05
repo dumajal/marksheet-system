@@ -1,0 +1,21 @@
+{% extends 'base.html' %}
+{% block content %}
+<h2>Admin Dashboard</h2>
+<table>
+<tr>
+<th>Username</th>
+<th>Email</th>
+<th>Action</th>
+</tr>
+{% for u in users %}
+<tr>
+<td>{{u.username}}</td>
+<td>{{u.email}}</td>
+<td>
+<a href="/add_marks/{{u.id}}">Add Marks</a>
+<a href="/delete/{{u.id}}">Delete</a>
+</td>
+</tr>
+{% endfor %}
+</table>
+{% endblock %}
