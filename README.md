@@ -49,13 +49,9 @@ A full-featured **Django web application** for managing student marksheets with 
 ## Installation & Setup
 
 ### Prerequisites
-- Python 3.x
+- Python
 - Django installed
 - Git (optional for version control)
 
-### Steps
-
-1. Clone the repository:
-```bash
 git clone https://github.com/yourusername/marksheet-system.git
 cd marksheet-system
